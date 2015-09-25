@@ -1,4 +1,4 @@
-Welcome to the JavaTrieLibrary wiki!
+# Welcome to the JavaTrieLibrary wiki!
 
 This is the requirement doc.
 
@@ -19,5 +19,5 @@ This is the requirement doc.
 - User should be able to pretty print a subtree.
 
 **What are the application(s)?**
-# Android keypad word guessing.
-# 
+1. Android keypad word guessing.
+2. 
